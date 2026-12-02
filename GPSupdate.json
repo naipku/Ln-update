@@ -1,6 +1,6 @@
 {
-  "versionCode": 102194,
-  "versionName": "1.2.194",
+  "versionCode": 102195,
+  "versionName": "1.2.195",
   "apkUrl": "https://github.com/naipku/Ln-update/blob/main/GPSTracker.apk",
-  "releaseNotes": "- Cải thiện hiệu năng"
+  "releaseNotes": "- Cải thiện đọc KMZ"
 }
